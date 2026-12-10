@@ -2,10 +2,6 @@
 default_team = "sc-dev"
 identity = "team-lead"
 
-[[atm.post_send_hooks]]
-recipient = "csc"
-command = [".claude/scripts/atm-nudge.sh", "csc"]
-
 [plugins.gh_monitor]
 team = "sc-dev"
 repo = "randlee/synaptic-canvas-dolt"
